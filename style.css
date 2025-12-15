@@ -1,0 +1,291 @@
+body {
+ margin: 0;
+padding: 0;
+font-family: cursive;
+}
+
+header {
+    border-bottom: 1px solid firebrick;
+    background-color: #fcfcfc;
+}
+
+
+.header-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    margin: 0px auto;
+    padding: 15px 0px;
+}
+
+
+.logo-container a{
+    text-decoration: none;
+}
+
+.logo-container .main-logo {
+    display: flex;
+    align-items: center;
+}
+
+
+
+.logo-container img {
+    width: 60px;
+}
+
+
+.logo-container h6 {
+    margin: 0px 0px 0px 5px;
+    color: firebrick;
+    text-transform: uppercase;
+    font-family: sans-serif;
+}
+
+
+.menu-container a {
+    text-decoration: none;
+    font-size: 15px;
+    color: firebrick;
+    margin: 0px 10px;
+    font-weight: 500;
+}
+
+.menu-container a:hover {
+    text-decoration: underline;
+    color: #f6931E;
+}
+
+
+.menu-container a:active {
+    /* text-decoration: underline;  */
+    color: #f6931E;
+}
+
+
+.button-container  button {
+    background-color: firebrick;
+    color: white;
+    font-size: 12px;
+    font-family: cursive;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+
+.button-container button:hover {
+    background-color: firebrick;
+}
+
+
+.hero-section {
+    background-image: url(background.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+
+
+
+.hero-section .hero-content {
+    text-align: center;
+   
+    padding: 70px 0px 0px 0px;
+}
+
+.hero-section .hero-content h1 {
+    font-size: 50px;
+    color: firebrick;
+    margin: 0px;
+    letter-spacing: -10;
+}
+
+.hero-section .hero-content span {
+    /* border-bottom: 33px solid #f6931E; */
+    display: inline-block;
+    background: linear-gradient(#f8c9b1 0 0);
+    background-size: 100% 40% ;
+    background-position: 0.70%;
+    background-repeat: no-repeat;
+}
+
+
+
+.hero-section .hero-content p {
+    font-size: 18px;
+    color: firebrick;
+    max-width: 470px;
+    margin: 20px auto;
+}
+
+
+
+.hero-section .hero-content a {
+    background-color: firebrick;
+    color: white;
+    font-size: 12px;
+    font-family: cursive;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.hero-section .hero-image {
+   margin: 50px 0px;
+}
+
+.hero-section .hero-image  img{
+    margin: 0px auto;
+    width: 1000px;
+    height: 500%;
+    object-fit: cover;
+    display: block;
+    border: 10px solid whitesmoke;
+    border-radius: 10px;
+}
+
+
+.mini-menu-section {
+    background-color: #fcfcfc;
+    padding: 50px 0px 20px 0px;
+}
+
+
+.mini-menu-section .mini-menu-title {
+    text-align: center;
+    padding: 50px opx;
+}
+.mini-menu-section .mini-menu-title h2 {
+    font-size: 30px;
+    color: firebrick;
+}
+
+
+
+.mini-menu-section .mini-menu-grid {
+    display: flex;
+    justify-content: space-between;
+     width: 80%;
+    margin: 0px auto;
+    padding-bottom: 40px;
+    border-bottom: 1px solid firebrick;
+}
+
+.mini-menu-section .main-grid svg {
+    width: 30px;
+    padding: 20px;
+    border-radius: 5px;
+    background-color: #ececec;
+}
+
+.mini-menu-section .main-grid h5 {
+   font-size: 18px;
+   margin: 5px;
+   color: firebrick;
+}
+
+.mini-menu-section .main-grid p {
+   font-size: 12px;
+   margin: 5px;
+   color: firebrick;
+}
+
+.recipe-history-section {
+    padding: 50px 0px 30px 0px;
+}
+
+
+
+
+
+.recipe-history {
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+    margin: 0px auto;
+}
+
+
+
+
+.recipe-history img {
+    width: 400px;
+    border-radius: 10px;
+}
+
+.recipe-history-content  h2{
+    font-size: 30px;
+    color: firebrick;
+    margin: 5px 0px;
+
+}
+
+
+.recipe-history-content p {
+    font-size: 13px;
+    margin: 5px 0px;
+    color: firebrick;
+}
+
+
+.before-footer-section {
+    padding: 50px 0px 30px 0px;
+    background-color: #fcfcfc;
+
+}
+
+.before-footer {
+    text-align: center;
+    background-color: #dbfff1;
+    width: 80%;
+    margin: 0px auto;
+    padding: 30px 0px 40px 0px;
+    border-radius: 10px;
+    box-shadow: 3px 2px 5px  black;
+}
+
+
+
+
+.before-footer h2 {
+    font-size: 30px;
+    margin: 5px 0px;
+    color: firebrick;
+}
+
+.before-footer p {
+    font-size: 13px;
+    margin: 5px 0px;
+    color: firebrick;
+}
+
+
+.before-footer a {
+    background-color: firebrick;
+    color: white;
+    font-size: 12px;
+    font-family: cursive;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    margin-top: 20px;
+    display: inline-block;
+}
+
+
+
+
+
+
+
+
